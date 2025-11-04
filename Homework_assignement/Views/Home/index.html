@@ -1,0 +1,66 @@
+﻿
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RescueBus</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Your Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#home">RescueBus</a>
+            <div class="navbar-nav">
+                <a class="nav-link nav-link-home" href="#home">Home</a>
+                <a class="nav-link nav-link-history" href="#rideHistory">Ride History</a>
+                <a class="nav-link nav-link-manage" href="#manage">Manage</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <!-- Screens are just divs that are shown/hidden -->
+        <div id="homeScreen" class="app-screen">
+            <h1>Home Screen - To Be Built</h1>
+            <button id="bookAmbulanceBtn" class="btn btn-success">BOOK AMBULANCE</button>
+            <button id="sosBtn" class="btn btn-danger">S.O.S.</button>
+        </div>
+
+        <div id="selectServiceScreen" class="app-screen d-none">
+            <h1>Select a Service - To Be Built</h1>
+        </div>
+
+        <div id="bookingFormScreen" class="app-screen d-none">
+            <h1>Booking Form - To Be Built</h1>
+            <!-- Form will go here -->
+        </div>
+
+        <div id="bookingConfirmedScreen" class="app-screen d-none">
+            <h1>Booking Confirmed - To Be Built</h1>
+        </div>
+
+        <div id="rideHistoryScreen" class="app-screen d-none">
+            <h1>Ride History - To Be Built</h1>
+            <div id="rideHistoryList"></div>
+        </div>
+
+        <div id="manageScreen" class="app-screen d-none">
+            <h1>Driver and Vehicle Management - To Be Built</h1>
+            <!-- CRUD interfaces will go here -->
+        </div>
+    </main>
+
+    <!-- jQuery and Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Your Custom JavaScript -->
+    <script src="scripts.js"></script>
+</body>
+</html>

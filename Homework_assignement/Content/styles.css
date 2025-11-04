@@ -1,0 +1,26 @@
+﻿body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand::after {
+    content: "you're better off not dead";
+    display: block;
+    font-size: 0.8rem;
+    font-weight: normal;
+    opacity: 0.8;
+}
+
+.app-screen {
+    /* Styles for your main content screens */
+}
+
+.card {
+    transition: transform 0.2s;
+}
+
+    .card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+/* Add more custom styles here to make your UI unique and neat */
